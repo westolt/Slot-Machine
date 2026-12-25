@@ -37,3 +37,51 @@
 .spin-button:hover {
   background-color: rgb(128, 24, 24);
 }
+
+.loading-screen {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  color: #ddca8d;
+  font-family: "Questrial", sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+
+  z-index: 10;
+  pointer-events: none;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.loading-screen {
+  pointer-events: none;
+}
+
+.loading-screen button {
+  pointer-events: auto;
+}
+
+.loading-screen button {
+  width: 50%;
+  min-height: 65px;
+  padding: 1rem 1.5rem;
+
+  border: 5px solid #292f3b;
+  border-radius: 5px;
+
+  background-color: #1e222b;
+  color: #ddca8d;
+
+  font-family: "Questrial", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+
+  cursor: pointer;
+}
+
+.loading-screen button:hover {
+  background-color: #101218;
+  border-color: #3b4352;
+}
